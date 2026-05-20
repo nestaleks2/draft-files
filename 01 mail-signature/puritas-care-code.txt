@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Puritas Care UG E-Mail-Signatur</title>
+</head>
+<body style="margin:0; padding:24px; background:#ffffff;">
+  <table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; color:#111111; font-size:13px; line-height:1.45; max-width:620px;">
+    <tr>
+      <td style="padding-bottom:14px;">
+        <p style="margin:0 0 10px 0;">Mit freundlichen Grüßen</p>
+        <p style="margin:0;">
+          <strong style="font-size:14px;">i.A. Hermann Goldberg</strong><br>
+          Administration
+        </p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:14px 0 16px 0; border-top:1px solid #d9d9d9;">
+        <img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAjMAAAEsCAYAAAA2OjIRAAAACXBIWXMAAC4jAAAuIwF4pT92AAAGMWlUWHRYTUw6Y29tLmFkb2JlLnhtcAAAAAAAPD94cGFja2V0IGJlZ2luPSLvu78iIGlkPSJXNU0wTXBDZWhpSHpyZVN6TlRjemtjOWQiPz4gPHg6eG1wbWV0YSB4bWxuczp4PSJhZG9iZTpuczptZXRhLyIgeDp4bXB0az0iQWRvYmUgWE1QIENvcmUgOS4xLWMwMDIgNzkuZjM1NGVmYywgMjAyMy8xMS8wOS0xMjo0MDoyNyAgICAgICAgIj4gPHJkZjpSREYgeG1sbnM6cmRmPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5LzAyLzIyLXJkZi1zeW50YXgtbnMjIj4gPHJkZjpEZXNjcmlwdGlvbiByZGY6YWJvdXQ9IiIgeG1sbnM6eG1wPSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvIiB4bWxuczpkYz0iaHR0cDovL3B1cmwub3JnL2RjL2VsZW1lbnRzLzEuMS8iIHhtbG5zOnBob3Rvc2hvcD0iaHR0cDovL25zLmFkb2JlLmNvbS9waG90b3Nob3AvMS4wLyIgeG1sbnM6eG1wTU09Imh0dHA6Ly9ucy5hZG9iZS5jb20veGFwLzEuMC9tbS8iIHhtbG5zOnN0RXZ0PSJodHRwOi8vbnMuYWRvYmUuY29tL3hhcC8xLjAvc1R5cGUvUmVzb3VyY2VFdmVudCMiIHhtcDpDcmVhdG9yVG9vbD0iQWRvYmUgUGhvdG9zaG9wIDI1LjQgKFdpbmRvd3MpIiB4bXA6Q3JlYXRlRGF0ZT0iMjAyNS0xMi0xM1QxMTozMzo0NiswMjowMCIgeG1wOk1vZGlmeURhdGU9IjIwMjUtMTItMTNUMTE6Mzg6MzgrMDI6MDAiIHhtcDpNZXRhZGF0YURhdGU9IjIwMjUtMTItMTNUMTE6Mzg6MzgrMDI6MDAiIGRjOmZvcm1hdD0iaW1hZ2UvcG5nIiBwaG90b3Nob3A6Q29sb3JNb2RlPSIzIiB4bXBNTTpJbnN0YW5jZUlEPSJ4bXAuaWlkOjNhOGJjMmIwLTE2OWMtMTA0Mi1hYzViLWE5MjJmNmMxNTMwYSIgeG1wTU06RG9jdW1lbnRJRD0iYWRvYmU6ZG9jaWQ6cGhvdG9zaG9wOjNlNGI2Y2I4LThjMDEtY2Q0ZS1iMjllLWRjMmQ3NzI5Y2I5MSIgeG1wTU06T3JpZ2luYWxEb2N1bWVudElEPSJ4bXAuZGlkOmU3YmE2YWQxLWQ2NzItYTA0ZS1hZGJmLTA5YzNhYmE0M2IxOSI+IDx4bXBNTTpIaXN0b3J5PiA8cmRmOlNlcT4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImNyZWF0ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6ZTdiYTZhZDEtZDY3Mi1hMDRlLWFkYmYtMDljM2FiYTQzYjE5IiBzdEV2dDp3aGVuPSIyMDI1LTEyLTEzVDExOjMzOjQ2KzAyOjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjUuNCAoV2luZG93cykiLz4gPHJkZjpsaSBzdEV2dDphY3Rpb249ImNvbnZlcnRlZCIgc3RFdnQ6cGFyYW1ldGVycz0iZnJvbSBhcHBsaWNhdGlvbi92bmQuYWRvYmUucGhvdG9zaG9wIHRvIGltYWdlL3BuZyIvPiA8cmRmOmxpIHN0RXZ0OmFjdGlvbj0ic2F2ZWQiIHN0RXZ0Omluc3RhbmNlSUQ9InhtcC5paWQ6M2E4YmMyYjAtMTY5Yy0xMDQyLWFjNWItYTkyMmY2YzE1MzBhIiBzdEV2dDp3aGVuPSIyMDI1LTEyLTEzVDExOjM4OjM4KzAyOjAwIiBzdEV2dDpzb2Z0d2FyZUFnZW50PSJBZG9iZSBQaG90b3Nob3AgMjUuNCAoV2luZG93cykiIHN0RXZ0OmNoYW5nZWQ9Ii8iLz4gPC9yZGY6U2VxPiA8L3htcE1NOkhpc3Rvcnk+IDwvcmRmOkRlc2NyaXB0aW9uPiA8L3JkZjpSREY+IDwveDp4bXBtZXRhPiA8P3hwYWNrZXQgZW5kPSJyIj8+l3+kyAAAHm5JREFUeJzt3U1MXFee9/GfQ1QIjJFxBQlkPJWxBVLiRNjWIwUWjTzuXtkttbOwejVOWuMFs+p2tp7F09J4G3evHhY8SsezankRt2R7lXgsekG1NMKgxIlEyUyqU6iQSIGFSSFKQTMLuATDPafe7tspvp9Np21z61B1697fPf/zckQRyE6OX5R0TlJm538BAEDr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" alt="Puritas Care" width="260" style="display:block; width:260px; max-width:100%; height:auto; border:0; outline:none; text-decoration:none;">
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:0 0 12px 0;">
+        <p style="margin:0;">
+          <strong>Puritas Care UG</strong><br>
+          Droysenstr. 5<br>
+          10629 Berlin-DE
+        </p>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:0 0 12px 0;">
+        <table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; color:#111111; font-size:13px; line-height:1.45;">
+          <tr>
+            <td style="padding:0 18px 4px 0; color:#666666;">Geschäftsleitung</td>
+            <td style="padding:0 0 4px 0;">Aleksander Zepenjuk</td>
+          </tr>
+          <tr>
+            <td style="padding:0 18px 4px 0; color:#666666;">Administration</td>
+            <td style="padding:0 0 4px 0;">Hermann Goldberg</td>
+          </tr>
+          <tr>
+            <td style="padding:0 18px 0 0; color:#666666;">Head Assistant</td>
+            <td style="padding:0;">Marcelina Maschler</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding:12px 0; border-top:1px solid #d9d9d9; border-bottom:1px solid #d9d9d9;">
+        <table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; color:#111111; font-size:13px; line-height:1.6;">
+          <tr>
+            <td style="padding:0 10px 0 0; color:#666666;">Web</td>
+            <td><a href="https://puritas-care.de" style="color:#111111; text-decoration:none;">puritas-care.de</a></td>
+          </tr>
+          <tr>
+            <td style="padding:0 10px 0 0; color:#666666;">E-Mail</td>
+            <td><a href="mailto:info@puritas-care.de" style="color:#111111; text-decoration:none;">info@puritas-care.de</a></td>
+          </tr>
+          <tr>
+            <td style="padding:0 10px 0 0; color:#666666;">Tel.</td>
+            <td><a href="tel:+498005535003" style="color:#111111; text-decoration:none;">+49 (0)800 55 35 003</a></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+
+    <tr>
+      <td style="padding-top:10px;">
+        <p style="margin:0 0 6px 0; font-size:12px; color:#555555;">
+          HRB 283274 B Amtsgericht Charlottenburg
+        </p>
+        <p style="margin:0; font-size:12px;">
+          <a href="http://puritas-care.de/datenschutzerklaerung" style="color:#111111; text-decoration:underline;">Datenschutzerklärung</a>
+        </p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

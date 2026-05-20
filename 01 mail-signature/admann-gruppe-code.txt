@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>ADMANN UG E-Mail-Signatur</title>
+</head>
+<body style="margin:0; padding:24px; background:#ffffff;">
+  <table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; color:#111111; font-size:13px; line-height:1.45; max-width:620px;">
+    <tr>
+      <td style="padding-bottom:14px;">
+        <p style="margin:0 0 10px 0;">Mit freundlichen Grüßen</p>
+        <p style="margin:0;">
+          <strong style="font-size:14px;">i.A. Hermann Goldberg</strong><br>
+          Administration
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:14px 0 16px 0; border-top:1px solid #d9d9d9;">
+        <img src="data:image/png;base64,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" alt="ADMANN GRUPPE" width="360" style="display:block; width:360px; max-width:100%; height:auto; border:0; outline:none; text-decoration:none;">
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:0 0 12px 0;">
+        <p style="margin:0;">
+          <strong>ADMANN UG</strong><br>
+          Cauerstr. 23<br>
+          10587 Berlin-DE
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:0 0 12px 0;">
+        <table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; color:#111111; font-size:13px; line-height:1.45;">
+          <tr>
+            <td style="padding:0 18px 4px 0; color:#666666;">Geschäftsleitung</td>
+            <td style="padding:0 0 4px 0;">Adrian Wiszniewski</td>
+          </tr>
+          <tr>
+            <td style="padding:0 18px 4px 0; color:#666666;">Administration</td>
+            <td style="padding:0 0 4px 0;">Hermann Goldberg</td>
+          </tr>
+          <tr>
+            <td style="padding:0 18px 0 0; color:#666666;">Head Assistant</td>
+            <td style="padding:0;">Marcelina Maschler</td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:12px 0; border-top:1px solid #d9d9d9; border-bottom:1px solid #d9d9d9;">
+        <table cellpadding="0" cellspacing="0" border="0" style="font-family: Arial, Helvetica, sans-serif; color:#111111; font-size:13px; line-height:1.6;">
+          <tr>
+            <td style="padding:0 10px 0 0; color:#666666;">Web</td>
+            <td><a href="https://admann-gruppe.de" style="color:#111111; text-decoration:none;">admann-gruppe.de</a></td>
+          </tr>
+          <tr>
+            <td style="padding:0 10px 0 0; color:#666666;">E-Mail</td>
+            <td><a href="mailto:info@admann-gruppe.de" style="color:#111111; text-decoration:none;">info@admann-gruppe.de</a></td>
+          </tr>
+          <tr>
+            <td style="padding:0 10px 0 0; color:#666666;">Tel.</td>
+            <td><a href="tel:+493065864998" style="color:#111111; text-decoration:none;">+49 (0)30 65 864 998</a></td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+    <tr>
+      <td style="padding-top:10px;">
+        <p style="margin:0 0 6px 0; font-size:12px; color:#555555;">
+          HRB 286966 B Amtsgericht Charlottenburg
+        </p>
+        <p style="margin:0; font-size:12px;">
+          <a href="https://admann-gruppe.de/datenschutz.html" style="color:#111111; text-decoration:underline;">Datenschutzerklärung</a>
+        </p>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
